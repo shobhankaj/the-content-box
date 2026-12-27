@@ -1,0 +1,1 @@
+# The Content Box\nResponsive React + Vite portfolio for a Gen-Z, meme-first social media studio.\n\nRun: `npm install` then `npm run dev`.\n\nBefore launch: replace demo concepts with your real client work; update email and WhatsApp details in src/main.jsx; add social profile links. Demo meme concepts are original samples.
